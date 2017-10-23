@@ -4,8 +4,8 @@ GitHub is used to develop the specification(s) using the following process:
 
 * The "master" branch is the editors' draft.
 * To propose a change, edit the AsciiDoc files for the draft document in a branch of the master branch.
-** For part 1 of WFS 3.0 the files of the master branch are at https://github.com/opengeospatial/WFS_FES/tree/master/core.
-** If you want to propose multiple changes, use separate branches so that the working group can discuss and accept or reject changes individually.
+  * For part 1 of WFS 3.0 the files of the master branch are at https://github.com/opengeospatial/WFS_FES/tree/master/core.
+  * If you want to propose multiple changes, use separate branches so that the working group can discuss and accept or reject changes individually.
 * Commit the changes to a branch on GitHub.
 * Create a pull request for the branch and submit it.
 * The working group will discuss pull requests and approved pull requests will be merged by the editors. The editors will also regenerate the HTML document to keep the AsciiDoc and HTML versions of the editors' draft in sync.
