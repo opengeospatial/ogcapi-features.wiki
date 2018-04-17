@@ -16,10 +16,6 @@ This assumes that you are familiar with *git* and *GitHub*. GitHub offers traini
 
 One of the following two workflows are recommended. In both cases the AsciiDoc and other files are edited locally in a branch. The difference is whether the git command line interface is used or the GitHub Desktop tools.
 
-### Use the git command line interface
-
-...
-
 ### Use the GitHub Desktop tools
 
 The steps below link to a tutorial from GitHub. Please keep in mind that you will not edit pages of some website, but the AsciiDoc files of the WFS standard.
@@ -31,9 +27,8 @@ The steps below link to a tutorial from GitHub. Please keep in mind that you wil
 * [Add Local Commits](https://services.github.com/on-demand/github-desktop/add-commits-github-desktop)
 * [Open a Pull Request](https://services.github.com/on-demand/github-desktop/pull-request-github-desktop)
 
-Note that as the editors' draft is updated after the merge of a pull request into the mater branch, you should [update your local copy](https://services.github.com/on-demand/github-desktop/push-with-github-desktop) before making new edits to lower the risk of conflicts.
+Note that as the editors' draft is updated after the merge of a pull request into the master branch, you should [update your local copy](https://services.github.com/on-demand/github-desktop/push-with-github-desktop) before making new edits to lower the risk of conflicts.
 
- 
+### Use the Git command line interface
 
- 
-
+If the Mac Git Bash command-line tool is preferred, consider learning the steps described at the [Code School Git Tutorial](https://try.github.io/levels/1/challenges/1).
