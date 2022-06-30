@@ -2,8 +2,8 @@ The following table associates WFS 2.0.2 Conformance Classes to OGC API Features
 
 |	WFS 2.0.2 Conformance Classes	|	OGC API Features Part	|
 |---|---|
-|	Simple WFS	|	1	|
-|	Basic WFS	|	1	|
+|	Simple WFS	|	1, 2	|
+|	Basic WFS	|	1, 2	|
 |	Transactional WFS	|	4	|
 |	Locking WFS	|	4	|
 |	HTTP GET	|	1	|
